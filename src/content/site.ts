@@ -30,6 +30,36 @@ export const cv = {
   ],
 } as const
 
+// semester as "<Season> <Year>", e.g. "Fall 2020". Season is one of
+// Spring/Summer/Fall/Winter — the page sorts by it, so spelling matters.
+export type Season = "Spring" | "Summer" | "Fall" | "Winter"
+export type TeachingClass = {
+  readonly course: string
+  readonly semester: `${Season} ${number}`
+  // if set, the course links to its own page at /teaching/<slug>
+  readonly slug?: string
+}
+
+export const teaching = {
+  role: "Instructor",
+  institution: "University of Massachusetts Lowell",
+  location: "Lowell, MA, USA",
+  // The page groups + sorts by semester, so order here doesn't matter and a
+  // course may repeat across terms (just add more rows).
+  classes: [
+    {
+      course: "COMP.3010 Organization of Programming Languages",
+      semester: "Summer 2026",
+      slug: "comp-3010",
+    },
+  ],
+} as const satisfies {
+  role: string
+  institution: string
+  location: string
+  classes: readonly TeachingClass[]
+}
+
 export type NavItem = {
   readonly href: Route
   readonly label: string
