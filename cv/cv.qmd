@@ -9,7 +9,7 @@
 # CSS (.cv-content) floats the span right on the web. One source, both formats.
 format:
   pdf:
-    geometry: "margin=0.55in"
+    geometry: "margin=0.55in, footskip=0.3in"
     fontsize: 11pt
     colorlinks: true
     linkcolor: sunsetlink
@@ -31,7 +31,16 @@ format:
         \setlength{\parindent}{0pt}
         \setlength{\parskip}{2pt}
         \setlist[itemize]{leftmargin=1.3em,topsep=1pt,itemsep=1pt,parsep=0pt}
-        \pagenumbering{gobble}
+        % page number in the bottom-right of every page. (Only KOMA's centre
+        % foot renders reliably under this template, so right-align the number
+        % within a full-width box placed there.)
+        \usepackage{scrlayer-scrpage}
+        \clearpairofpagestyles
+        \cfoot*{\makebox[\textwidth][r]{\thepage}}
+        \pagestyle{scrheadings}
+        % PDF metadata — deferred to \AtBeginDocument because hyperref loads
+        % after this header block (a bare \hypersetup here would be undefined)
+        \AtBeginDocument{\hypersetup{pdftitle={Adriano Corbelino II — Curriculum Vitae},pdfauthor={Adriano Corbelino II}}}
 bibliography: publications.bib
 csl: numeric.csl
 link-citations: true
