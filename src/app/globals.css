@@ -132,15 +132,16 @@
     font-weight: 600;
     color: hsl(18 85% 58%);
   }
-  /* entry lines: title/role on the left, date/place right-aligned */
+  /* entry lines: title/role on the left, date/place floated right. A float
+     (not flex) so a title made of several inline nodes — bold text, a comma,
+     a link — stays a single run instead of being spread across the row. */
   .cv-content p:has(.cv-meta) {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
+    display: flow-root; /* contain the float */
     margin: 0.15rem 0;
   }
   .cv-content .cv-meta {
-    flex-shrink: 0;
+    float: right;
+    margin-left: 1rem;
     color: hsl(var(--muted-foreground));
     font-style: normal;
     font-weight: 400;
