@@ -28,6 +28,8 @@ format:
         \definecolor{sunsetlink}{HTML}{C2410C}
         \titleformat{\section}{\large\scshape\bfseries\color{sunsetgold}}{}{0em}{}[{\color{sunsetorange}\titlerule}]
         \titlespacing*{\section}{0pt}{10pt}{3pt}
+        \titleformat{\subsection}{\normalsize\bfseries\color{sunsetlink}}{}{0em}{}
+        \titlespacing*{\subsection}{0pt}{6pt}{2pt}
         \setlength{\parindent}{0pt}
         \setlength{\parskip}{2pt}
         \setlist[itemize]{leftmargin=1.3em,topsep=1pt,itemsep=1pt,parsep=0pt}
@@ -46,11 +48,18 @@ csl: numeric.csl
 link-citations: true
 ---
 
+# Research Interests
+
+My research interests are in *programming language theory*, *type theory*, and
+*formal verification*. In particular, I study how *codata* and *copatterns* can
+bridge the functional and object-oriented paradigms, giving programmers a
+declarative way to define infinite and effectful objects.
+
 # Education
 
 **University of Massachusetts Lowell**`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
 
-*Third-year Computer Science PhD student — GPA 4.0/4.0*`\hfill`{=latex}[Jan 2024 – Now]{.cv-meta}
+*Computer Science PhD student — GPA 4.0/4.0*`\hfill`{=latex}[Jan 2024 – Now]{.cv-meta}
 
 **Federal University of Mato Grosso (UFMT)**`\hfill`{=latex}[Cuiabá, MT, Brazil]{.cv-meta}
 
@@ -62,9 +71,6 @@ link-citations: true
 
 *University of Massachusetts Lowell — advised by Prof. Paul Downen*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
 
-- Study how codata and copatterns can bridge the functional and object-oriented
-  paradigms, giving programmers a declarative way to define infinite and
-  effectful objects.
 - Developing **CoPy**, a Python language extension that brings copattern-based
   object-oriented programming to Python.
 - Contributed to **CoScheme** [@coscheme], a Racket/Scheme macro library for
@@ -84,6 +90,14 @@ link-citations: true
   deforestation in the Brazilian state of Mato Grosso.
 
 # Teaching Experience
+
+## Instructor of Record
+
+**COMP.3010 Organization of Programming Languages**`\hfill`{=latex}[Summer 2026]{.cv-meta}
+
+*University of Massachusetts Lowell*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
+
+## Teaching Assistant
 
 **Undergraduate Teaching Assistant**`\hfill`{=latex}[2018 – 2021]{.cv-meta}
 
@@ -117,9 +131,7 @@ link-citations: true
 
 **ICPC South America / Brazil Finalist**`\hfill`{=latex}[2021]{.cv-meta}
 
-**Outstanding Graduating Student (*Aluno Destaque*)**`\hfill`{=latex}[2020/2]{.cv-meta}
-
-*Federal University of Mato Grosso*
+**Academic Excellence Award**, [Brazilian Computer Society (SBC)](https://www.sbc.org.br/wp-content/uploads/2024/10/2021.pdf)`\hfill`{=latex}[2021]{.cv-meta}
 
 <!-- test scores (uncomment to include):
 TOEFL iBT 105 (R 28, L 29, S 22, W 26) · GRE 317 (V 155, Q 162, AW 3.5)
@@ -131,7 +143,7 @@ Languages
 :   Rocq/Coq, Lean, Haskell, Rust, Python, C#, C, and JavaScript
 
 Tools & Databases
-:   PostgreSQL, Microsoft SQL Server, .NET, Git, and QGIS
+:   PostgreSQL, Microsoft SQL Server, .NET, and QGIS
 
 Natural Languages
 :   Portuguese (native) and English (fluent)

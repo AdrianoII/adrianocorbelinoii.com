@@ -126,6 +126,12 @@
   .cv-content h2:first-child {
     margin-top: 0;
   }
+  .cv-content h3 {
+    margin: 0.75rem 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: hsl(18 85% 58%);
+  }
   /* entry lines: title/role on the left, date/place right-aligned */
   .cv-content p:has(.cv-meta) {
     display: flex;
