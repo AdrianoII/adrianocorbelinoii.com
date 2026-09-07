@@ -4,7 +4,7 @@ Personal website of Adriano Corbelino II.
 
 ## Stack
 
-- [Next.js 15](https://nextjs.org/) (App Router) + React 19
+- [Next.js 16](https://nextjs.org/) (App Router) + React 19
 - TypeScript
 - [Tailwind CSS](https://tailwindcss.com/) + [shadcn/ui](https://ui.shadcn.com/) (Radix) + [lucide-react](https://lucide.dev/)
 - Deployed on [Vercel](https://vercel.com/) (+ Vercel Analytics)
@@ -23,10 +23,11 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Project layout
 
-- `src/app/` — routes (`/`, `/cv`, `/projects`) plus typed `sitemap.ts` / `robots.ts`
+- `src/app/` — routes (`/`, `/cv`, `/projects`, `/teaching`, `/teaching/<course>`) plus typed `sitemap.ts` / `robots.ts`
 - `src/components/` — `nav-bar`, `social-links`, and `ui/` (shadcn primitives)
 - `src/content/site.ts` — typed site content (bio, links, nav, social)
 - `src/lib/utils.ts` — `cn()` class-name helper
+- `src/lib/metadata.ts` — `pageMetadata()`: per-page title, canonical, and Open Graph tags
 
 ## Scripts
 

@@ -33,7 +33,9 @@ export function SocialLinks() {
             <a
               href={link.href}
               title={link.title}
-              aria-label={link.label}
+              aria-label={
+                link.icon === "mail" ? link.label : `${link.label} (opens in new tab)`
+              }
               target={link.icon === "mail" ? undefined : "_blank"}
               rel={link.icon === "mail" ? undefined : "noopener noreferrer"}
             >

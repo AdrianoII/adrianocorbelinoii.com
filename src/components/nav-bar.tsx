@@ -44,6 +44,7 @@ export function NavBar() {
               aria-current={active ? "page" : undefined}
               className={cn(
                 "relative rounded-md px-3 py-2 text-base transition-colors lg:text-lg",
+                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                 active
                   ? "text-primary"
                   : "text-muted-foreground hover:text-foreground",

@@ -34,7 +34,7 @@ export default function Comp3010Page() {
       </header>
 
       <p className="text-muted-foreground">
-        🚧 Course page coming soon — syllabus, schedule, and materials will be
+        <span aria-hidden="true">🚧</span> Course page coming soon — syllabus, schedule, and materials will be
         posted here.
       </p>
     </section>

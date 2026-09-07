@@ -33,6 +33,7 @@ function renderBio(text: string) {
             className={`${link} underline underline-offset-4 hover:text-primary`}
           >
             {anchor[1]}
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
         )
       }
@@ -46,7 +47,7 @@ export default function HomePage() {
       <div className="relative aspect-square w-full max-w-sm">
         <Image
           src="/profile.jpg"
-          alt="Picture of Adriano Corbelino II"
+          alt="Adriano Corbelino II"
           fill
           priority
           quality={90}
@@ -60,14 +61,17 @@ export default function HomePage() {
           <h1>
             {/* the wave stays outside the gradient span: bg-clip-text would
                 render the emoji transparent */}
-            <span className="text-twilight">{about.greeting}</span> 👋
+            <span className="text-twilight">{about.greeting}</span>{" "}
+            <span aria-hidden="true">👋</span>
           </h1>
           {about.bio.map((paragraph) => (
             <p key={paragraph}>{renderBio(paragraph)}</p>
           ))}
         </article>
         <p className="text-xl text-[hsl(var(--gold))] lg:text-2xl">
+          <span aria-hidden="true">👇 </span>
           {about.findMe}
+          <span aria-hidden="true"> 👇</span>
         </p>
         <SocialLinks />
       </div>

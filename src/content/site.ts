@@ -16,7 +16,7 @@ export const about = {
     "I am Adriano, a Computer Science PhD student at the **University of Massachusetts Lowell**, advised by [Prof. Paul Downen](https://pauldownen.com/).",
     "My research explores how we can merge programming paradigms — using **codata** to bridge the gap between the **functional** and **object-oriented** worlds. If that sounds interesting, check out my current project **CoPy**, which takes the converse route and brings **copatterns** to Python.",
   ],
-  findMe: "👇 You can find me on 👇",
+  findMe: "You can find me on",
 } as const
 
 export const cv = {
