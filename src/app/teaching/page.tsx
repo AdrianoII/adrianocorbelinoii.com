@@ -1,15 +1,13 @@
-import type { Metadata } from "next"
 import Link from "next/link"
 
 import { teaching, type TeachingClass } from "@/content/site"
+import { pageMetadata } from "@/lib/metadata"
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/teaching",
   title: "Teaching",
   description: "Courses taught by Adriano Corbelino II, by semester.",
-  alternates: {
-    canonical: "/teaching",
-  },
-}
+})
 
 // chronological order of seasons within a year
 const SEASON_ORDER = ["Winter", "Spring", "Summer", "Fall"]
@@ -61,7 +59,7 @@ export default function TeachingPage() {
                 <li key={cls.course} className="text-foreground">
                   {cls.slug ? (
                     <Link
-                      href={`/teaching/${cls.slug}`}
+                      href={`/teaching/${cls.slug}` as const}
                       className="text-[hsl(var(--rose))] underline underline-offset-4 transition-colors hover:text-primary"
                     >
                       {cls.course}

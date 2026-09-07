@@ -1,14 +1,10 @@
-import type { Metadata } from "next"
 import Image from "next/image"
 
 import { about } from "@/content/site"
 import { SocialLinks } from "@/components/social-links"
+import { pageMetadata } from "@/lib/metadata"
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
-  },
-}
+export const metadata = pageMetadata({ path: "/" })
 
 /* renders the bio's mini-markup: **text** → gold highlight,
    [text](url) → rose external link */

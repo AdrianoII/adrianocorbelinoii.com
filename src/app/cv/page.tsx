@@ -1,19 +1,17 @@
 import { readFileSync } from "node:fs"
 import { join } from "node:path"
-import type { Metadata } from "next"
 import { Download } from "lucide-react"
 
 import { cv, siteConfig } from "@/content/site"
 import { Button } from "@/components/ui/button"
+import { pageMetadata } from "@/lib/metadata"
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/cv",
   title: "CV",
   description:
     "The CV of Adriano Corbelino II — education, research, publications, teaching, and industry experience, available as a downloadable PDF.",
-  alternates: {
-    canonical: "/cv",
-  },
-}
+})
 
 // Generated from cv/cv.qmd by cv/build.sh — a trusted, body-only HTML fragment.
 const cvHtml = readFileSync(

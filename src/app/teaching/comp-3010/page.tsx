@@ -1,19 +1,19 @@
-import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 
 import { teaching } from "@/content/site"
+import { pageMetadata } from "@/lib/metadata"
 
-const course = "COMP.3010 Organization of Programming Languages"
-const semester = "Summer 2026"
+// Single source of truth is teaching.classes; fail the build if it drifts.
+const cls = teaching.classes.find((c) => c.slug === "comp-3010")
+if (!cls) throw new Error("comp-3010 is missing from teaching.classes")
+const { course, semester } = cls
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/teaching/comp-3010",
   title: course,
   description: `${course} — taught by Adriano Corbelino II at ${teaching.institution}, ${semester}.`,
-  alternates: {
-    canonical: "/teaching/comp-3010",
-  },
-}
+})
 
 export default function Comp3010Page() {
   return (

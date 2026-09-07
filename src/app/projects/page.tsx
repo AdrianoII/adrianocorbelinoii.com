@@ -1,13 +1,11 @@
-import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/projects",
   title: "Projects",
   description:
     "Projects by Adriano Corbelino II across programming languages, formal verification, and systems programming. Coming soon.",
-  alternates: {
-    canonical: "/projects",
-  },
-}
+})
 
 export default function ProjectsPage() {
   return (

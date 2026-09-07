@@ -21,6 +21,9 @@ export function NavBar() {
       <Link
         href="/"
         title="Homepage"
+        // The ::after overlay (fed by data-text) duplicates the name visually;
+        // an explicit label keeps screen readers from announcing it twice.
+        aria-label={siteConfig.name}
         // data-text feeds the ::after overlay that breathes the gradient
         data-text={siteConfig.name}
         className={cn(

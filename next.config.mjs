@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Statically type every <Link href> against the real route tree.
+  typedRoutes: true,
   // Emit source maps for the production client bundles (the code is public on
   // GitHub anyway) so debugging + Lighthouse's source-map check are satisfied.
   productionBrowserSourceMaps: true,

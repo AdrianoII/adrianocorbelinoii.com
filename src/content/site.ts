@@ -1,3 +1,5 @@
+import type { Route } from "next"
+
 export const siteConfig = {
   name: "Adriano Corbelino II",
   title: "Adriano Corbelino II",
@@ -11,7 +13,7 @@ export const about = {
   greeting: "Hello There!",
   // **word** marks a gold highlight; [text](url) becomes a rose link.
   bio: [
-    "I am Adriano, a Computer Science PhD student at the **University of Massachusetts Lowell**, advised by [Dr. Paul Downen](https://pauldownen.com/).",
+    "I am Adriano, a Computer Science PhD student at the **University of Massachusetts Lowell**, advised by [Prof. Paul Downen](https://pauldownen.com/).",
     "My research explores how we can merge programming paradigms — using **codata** to bridge the gap between the **functional** and **object-oriented** worlds. If that sounds interesting, check out my current project **CoPy**, which takes the converse route and brings **copatterns** to Python.",
   ],
   findMe: "👇 You can find me on 👇",
@@ -33,15 +35,17 @@ export const cv = {
 // semester as "<Season> <Year>", e.g. "Fall 2020". Season is one of
 // Spring/Summer/Fall/Winter — the page sorts by it, so spelling matters.
 export type Season = "Spring" | "Summer" | "Fall" | "Winter"
+export type CourseSlug = "comp-3010"
 export type TeachingClass = {
   readonly course: string
   readonly semester: `${Season} ${number}`
-  // if set, the course links to its own page at /teaching/<slug>
-  readonly slug?: string
+  // if set, the course links to its own page at /teaching/<slug>; add the
+  // slug here when you add the page so hrefs stay type-checked
+  readonly slug?: CourseSlug
 }
 
 export const teaching = {
-  role: "Instructor",
+  role: "Instructor of Record",
   institution: "University of Massachusetts Lowell",
   location: "Lowell, MA, USA",
   // The page groups + sorts by semester, so order here doesn't matter and a
@@ -60,6 +64,7 @@ export const teaching = {
   classes: readonly TeachingClass[]
 }
 
+// `Route` comes from Next's typedRoutes: every href must be a real page.
 export type NavItem = {
   readonly href: Route
   readonly label: string
@@ -72,7 +77,6 @@ export const navItems = [
   { href: "/cv", label: "CV" },
 ] as const satisfies readonly NavItem[]
 
-export type Route = "/" | "/cv" | "/projects" | "/teaching"
 
 export type SocialLink = {
   readonly label: string
@@ -97,7 +101,7 @@ export const socialLinks = [
   {
     label: "LinkedIn",
     title: "My LinkedIn Profile",
-    href: "https://www.linkedin.com/in/adrianoii/?locale=en_US",
+    href: "https://www.linkedin.com/in/adrianoii/",
     icon: "linkedin",
   },
 ] as const satisfies readonly SocialLink[]

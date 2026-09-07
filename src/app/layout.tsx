@@ -2,13 +2,23 @@ import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/react"
 
 import { siteConfig } from "@/content/site"
+import { sharedOpenGraph } from "@/lib/metadata"
 import { NavBar } from "@/components/nav-bar"
 import "./globals.css"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: siteConfig.title,
+  title: {
+    default: siteConfig.title,
+    template: `%s · ${siteConfig.name}`,
+  },
   description: siteConfig.description,
+  // Pages set their own canonical + og:url via pageMetadata(); this is the
+  // fallback for any page that does not.
+  openGraph: sharedOpenGraph,
+  twitter: {
+    card: "summary",
+  },
 }
 
 export default function RootLayout({
