@@ -61,15 +61,17 @@ declarative way to define infinite and effectful objects.
 
 *Computer Science PhD student — GPA 4.0/4.0*`\hfill`{=latex}[Jan 2024 – Now]{.cv-meta}
 
+Advisor: Prof. Paul Downen
+
 **Federal University of Mato Grosso (UFMT)**`\hfill`{=latex}[Cuiabá, MT, Brazil]{.cv-meta}
 
 *B.Sc. in Computer Science — GPA 3.62/4.0 (8.84/10.0)*`\hfill`{=latex}[2017 – 2021]{.cv-meta}
 
 # Research Experience
 
-**Graduate Research Assistant**`\hfill`{=latex}[2024 – Now]{.cv-meta}
+**Graduate Research Assistant**`\hfill`{=latex}[Jan 2024 – Now]{.cv-meta}
 
-*University of Massachusetts Lowell — advised by Prof. Paul Downen*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
+*University of Massachusetts Lowell*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
 
 - Developing **CoPy**, a Python language extension that brings copattern-based
   object-oriented programming to Python.
@@ -95,7 +97,10 @@ declarative way to define infinite and effectful objects.
 
 **COMP.3010 Organization of Programming Languages**`\hfill`{=latex}[Summer 2026]{.cv-meta}
 
-*University of Massachusetts Lowell*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
+*University of Massachusetts Lowell*`\hfill`{=latex}[Online]{.cv-meta}
+
+- Sole instructor for an online summer section: lectures, assignments, exams,
+  and office hours.
 
 ## Teaching Assistant
 
@@ -106,6 +111,8 @@ declarative way to define infinite and effectful objects.
 - Designed problem sets and led recitations and office hours across five courses:
   Discrete Mathematics, Data Structures, Theory of Computation, Algorithms, and
   Compilers.
+
+`\newpage`{=latex}
 
 # Industry Experience
 
@@ -139,8 +146,8 @@ TOEFL iBT 105 (R 28, L 29, S 22, W 26) · GRE 317 (V 155, Q 162, AW 3.5)
 
 # Technical Skills
 
-Languages
-:   Rocq/Coq, Lean, Haskell, Rust, Python, C#, C, and JavaScript
+Programming Languages
+:   Rocq/Coq, Lean, Haskell, Rust, Racket/Scheme, Python, C#, C, and JavaScript
 
 Tools & Databases
 :   PostgreSQL, Microsoft SQL Server, .NET, and QGIS
@@ -152,3 +159,35 @@ Natural Languages
 
 ::: {#refs}
 :::
+
+# Presentations
+
+**CoPy: Declarative Object-Oriented Programming through Copatterns**`\hfill`{=latex}[May 9, 2025]{.cv-meta}
+
+*[New England Programming Languages and Systems Symposium (NEPLS)](https://nepls.org/Events/35/)*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
+
+<!-- Service (uncomment when there is something to list):
+# Service
+
+- Subreviewer, VENUE YEAR
+-->
+
+<!-- Software (uncomment when there is something to list):
+# Software
+
+**CoScheme** — Racket/Scheme macro library for compositional copatterns. <https://github.com/pdownen/CoScheme>
+
+**CoPy** — copatterns for Python. URL
+-->
+
+# References
+
+**Prof. Paul Downen**`\hfill`{=latex}[[paul@pauldownen.com](mailto:paul@pauldownen.com)]{.cv-meta}
+
+*Assistant Professor, University of Massachusetts Lowell*`\hfill`{=latex}[Lowell, MA, USA]{.cv-meta}
+
+<!-- Tibor (confirm with him before uncommenting):
+**Prof. Tibor FULL NAME**`\hfill`{=latex}[[EMAIL](mailto:EMAIL)]{.cv-meta}
+
+*TITLE, INSTITUTION*`\hfill`{=latex}[CITY]{.cv-meta}
+-->

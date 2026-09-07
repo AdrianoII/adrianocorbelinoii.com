@@ -17,6 +17,7 @@ mv -f cv_adrianoii.pdf ../public/cv_adrianoii.pdf
 echo "→ Rendering body-only HTML fragment (pandoc, with citations)…"
 quarto pandoc cv.qmd \
   --from markdown --to html \
+  --strip-comments \
   --citeproc --bibliography publications.bib --csl numeric.csl \
   --metadata link-citations=true \
   --shift-heading-level-by=1 \
