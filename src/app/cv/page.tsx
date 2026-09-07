@@ -57,14 +57,6 @@ export default function CvPage() {
               Download PDF
             </a>
           </Button>
-          <a
-            href={cv.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
-          >
-            Source<span className="sr-only"> (opens in new tab)</span>
-          </a>
         </div>
       </header>
 

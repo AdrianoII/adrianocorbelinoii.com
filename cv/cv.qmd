@@ -99,9 +99,6 @@ Advisor: Prof. Paul Downen
 
 *University of Massachusetts Lowell*`\hfill`{=latex}[Online]{.cv-meta}
 
-- Sole instructor for an online summer section: lectures, assignments, exams,
-  and office hours.
-
 ## Teaching Assistant
 
 **Undergraduate Teaching Assistant**`\hfill`{=latex}[2018 – 2021]{.cv-meta}
@@ -124,9 +121,9 @@ Advisor: Prof. Paul Downen
   optimized database queries at a debt-collection company.
 <!-- stack: C#, Python, PostgreSQL -->
 
-**Software Engineer Intern (part-time)**`\hfill`{=latex}[2018 – 2021]{.cv-meta}
+**Software Engineer Intern**`\hfill`{=latex}[2018 – 2021]{.cv-meta}
 
-*NUTI-IC — Núcleo de Tecnologia da Informação, Instituto de Computação, UFMT*`\hfill`{=latex}[Cuiabá, MT, Brazil]{.cv-meta}
+*NUTI-IC*`\hfill`{=latex}[Cuiabá, MT, Brazil]{.cv-meta}
 
 - Developed a health-surveillance system and public-health dashboards for the
   Mato Grosso State Health Department.
